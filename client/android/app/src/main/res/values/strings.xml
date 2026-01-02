@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Arena Royale</string>
+    <string name="title_activity_main">Arena Royale</string>
+    <string name="package_name">com.arenaroyale.app</string>
+    <string name="custom_url_scheme">com.arenaroyale.app</string>
+</resources>

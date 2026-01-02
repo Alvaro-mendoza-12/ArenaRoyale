@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+client/node_modules/
+package-lock.json
+client/package-lock.json
+
+# Build and Production
+client/build/
+dist/
+
+# Environment Variables
+.env
+client/.env
+server/.env
+*.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Mobile Build Artifacts
+client/android/app/build/
+client/android/.gradle/
+client/android/local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+node_modules
